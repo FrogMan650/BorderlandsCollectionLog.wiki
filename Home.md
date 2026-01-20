@@ -4,6 +4,7 @@ Update wish list:
 * ~~Tooltips for location and drop rate~~
 * ~~Custom graphics for every item type~~
 * Update drop rates for BL4 items
+* Add phosphene filter
 * Add a Phosphene hunt mode
     * Only shows items with phosphene drop rates
 * Test if it works with WINE
