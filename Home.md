@@ -10,7 +10,7 @@ Update wish list:
 * Update drop rates for BL4 items
 * Add Bloomreaper uniques
 * Add phosphene filter
-* Add a Phosphene hunt mode
+* Phosphene mode
     * Only shows items with phosphene drop rates
 * In settings menu replace item card display pane with an information pane
     * Add info about wiki and lootlemon with thank yous
