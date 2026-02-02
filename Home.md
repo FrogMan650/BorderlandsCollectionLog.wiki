@@ -3,8 +3,9 @@ Update wish list:
 * Multiple profiles
     * Dropdown list to select a profile
     * Button to delete the selected profile
-    * Text field and button to rename profile
     * Button to reset selected profile
+    * Text field and button to rename profile
+    * Button to create a new profile
 * ~Tooltips for location and drop rate~
 * ~Custom graphics for every item type~
 * ~Update drop rates for BL4 items~
