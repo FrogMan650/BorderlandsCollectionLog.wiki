@@ -1,6 +1,7 @@
 Update wish list:
 * ~Hunt mode~
 * Multiple profiles
+    * Button to load other profiles
     * Dropdown list to select a profile
     * Button to delete the selected profile
     * Button to reset selected profile
