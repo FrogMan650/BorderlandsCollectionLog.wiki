@@ -1,12 +1,12 @@
 Update wish list:
 * ~Hunt mode~
-* Multiple profiles
-    * Button to load other profiles
-    * Dropdown list to select a profile
-    * Button to delete the selected profile
-    * Button to reset selected profile
-    * Text field and button to rename profile
-    * Button to create a new profile
+* ~Multiple profiles~
+    * ~Button to load other profiles~
+    * ~Dropdown list to select a profile~
+    * ~Button to delete the selected profile~
+    * ~Button to reset selected profile~
+    * ~Text field and button to rename profile~
+    * ~Button to create a new profile~
 * ~Tooltips for location and drop rate~
 * ~Custom graphics for every item type~
 * ~Update drop rates for BL4 items~
