@@ -11,11 +11,11 @@ Update wish list:
 * ~Custom graphics for every item type~
 * ~Update drop rates for BL4 items~
 * ~Add Bloomreaper uniques~
-* Add phosphene filter
+* ~Add phosphene filter~
 * ~Phosphene mode~
     * ~Only shows items with phosphene drop rates~
 * In settings menu replace item card display pane with an information pane
     * Add info about wiki and lootlemon with thank yous
     * Maybe have various tutorials
-* Test if it works with WINE
+* ~Test if it works with WINE (it does)~
 * Get a native linux version working
