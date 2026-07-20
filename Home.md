@@ -20,4 +20,4 @@ Update wish list:
 * ~Test if it works with WINE (it does)~
 * Get a native linux version working
 * Add current profile to the top banner
-    *Maybe move the one from the settings menu
+    * Maybe move the one from the settings menu
