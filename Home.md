@@ -20,6 +20,6 @@ Update wish list:
 * ~Test if it works with WINE (it does)~
 * Get a native linux version working
 * ~Add current profile to the top banner~
-    * ~Maybe move the one from the settings menu~
+    * ~Maybe move the one from the settings menu (created a new combobox)~
 * Create a "pick for me" button to pick 1 item from the filtered cards
   * Probably put this button next to the banner profile picker
