@@ -23,3 +23,4 @@ Update wish list:
     * ~Maybe move the one from the settings menu (created a new combobox)~
 * Create a "pick for me" button to pick 1 item from the filtered cards
   * Probably put this button next to the banner profile picker
+* Go over all item data to check for mistakes
