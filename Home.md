@@ -15,8 +15,8 @@ Update wish list:
 * ~Phosphene mode~
     * ~Only shows items with phosphene drop rates~
 * **In settings menu replace item card display pane with an information pane**
-    * Add info about wiki and lootlemon with thank yous
-    * Maybe have various tutorials
+    * **Add info about wiki and lootlemon with thank yous**
+    * **Maybe have various tutorials**
 * ~Test if it works with WINE (it does)~
 * **Get a native linux version working**
 * ~Add current profile to the top banner~
