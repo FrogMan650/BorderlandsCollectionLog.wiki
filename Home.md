@@ -14,18 +14,18 @@ Update wish list:
 * ~Add phosphene filter~
 * ~Phosphene mode~
     * ~Only shows items with phosphene drop rates~
-* In settings menu replace item card display pane with an information pane
+* **In settings menu replace item card display pane with an information pane**
     * Add info about wiki and lootlemon with thank yous
     * Maybe have various tutorials
 * ~Test if it works with WINE (it does)~
-* Get a native linux version working
+* **Get a native linux version working**
 * ~Add current profile to the top banner~
     * ~Maybe move the one from the settings menu (created a new combobox)~
 * ~Create a "pick for me" button to pick 1 item from the filtered cards~
   * ~Probably put this button next to the banner profile picker~
-  * Create a better looking button
-* Go over all item data to check for mistakes
-* Skill tree builder
-* Unique image for every item
-   * Will need to work out a decent workflow for this for it to be feasible to collect 1.3k+ images
-* Make wiki and lootlemon links optional in item data
+  * **Create a better looking button**
+* **Go over all item data to check for mistakes**
+* **Skill tree builder**
+* **Unique image for every item**
+   * **Will need to work out a decent workflow for this for it to be feasible to collect 1.3k+ images**
+* **Make wiki and lootlemon links optional in item data**
