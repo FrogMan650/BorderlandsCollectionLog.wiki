@@ -21,6 +21,11 @@ Update wish list:
 * Get a native linux version working
 * ~Add current profile to the top banner~
     * ~Maybe move the one from the settings menu (created a new combobox)~
-* Create a "pick for me" button to pick 1 item from the filtered cards
-  * Probably put this button next to the banner profile picker
+* ~Create a "pick for me" button to pick 1 item from the filtered cards~
+  * ~Probably put this button next to the banner profile picker~
+  * Create a better looking button
 * Go over all item data to check for mistakes
+* Skill tree builder
+* Unique image for every item
+   * Will need to work out a decent workflow for this for it to be feasible
+* Make wiki and lootlemon links optional in item data
