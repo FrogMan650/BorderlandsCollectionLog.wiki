@@ -1,3 +1,3 @@
 # Borderlands Collection Log
-Welcome to what I'm calling the Borderlands Collection Log!\n
+Welcome to what I'm calling the Borderlands Collection Log!<br>
 This project is inspired by the way Oldschool Runescape incorporated a Collection Log into their game. A central place to see all of the unique drops in the game, where and how to get them, and an easy way to keep track of what you have and have not collected. Another inspiration is The Hunt, which is a community lead scavenger hunt where Streamers in the Borderlands community will compete to collect as many unique items as quickly as they can within various different Borderlands games.
