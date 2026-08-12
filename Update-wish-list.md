@@ -23,7 +23,7 @@ Update wish list:
     * ~Maybe move the one from the settings menu (created a new combobox)~
 * ~Create a "pick for me" button to pick 1 item from the filtered cards~
   * ~Probably put this button next to the banner profile picker~
-  * **Create a better looking button**
+  * ~Create a better looking button~
 * **Go over all item data to check for mistakes**
 * **Skill tree builder**
 * **Unique image for every item**
