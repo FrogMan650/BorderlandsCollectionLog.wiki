@@ -28,4 +28,4 @@ Update wish list:
 * **Skill tree builder**
 * **Unique image for every item**
    * **Will need to work out a decent workflow for this for it to be feasible to collect 1.3k+ images**
-* **Make wiki and lootlemon links optional in item data**
+* ~Make wiki and lootlemon links optional in item data~
