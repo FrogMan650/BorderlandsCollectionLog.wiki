@@ -18,7 +18,11 @@ Update wish list:
     * **Add info about wiki and lootlemon with thank yous**
     * **Maybe have various tutorials**
 * ~Test if it works with WINE (it does)~
-* **Get a native linux version working**
+* ~Get a native linux version working~
+  * Need to get a way to easily install
+  * Perhaps multiple options?
+    * Appimage
+    * Flatpak
 * ~Add current profile to the top banner~
     * ~Maybe move the one from the settings menu (created a new combobox)~
 * ~Create a "pick for me" button to pick 1 item from the filtered cards~
