@@ -13,5 +13,11 @@
 * Item counter rework
 # 1.3 - Multiplatform
 * ~Stable installer for Windows~
+  * Need to test on various different PCs for performance
 * Stable installer for Linux
+  * Need to test on various different distros
+    * Ubuntu
+    * Linux Mint
+    * CachyOS
+    * Maybe some other popular distros
   * Flatpak most likely, maybe Appimage as well
