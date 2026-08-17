@@ -1,4 +1,5 @@
 # 2.0 - "Finished"
+* General cleanup
 # 1.9 - Item Images
 * Unique image for every item
 # 1.8 - Skill Trees
