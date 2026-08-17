@@ -1,4 +1,3 @@
-Update wish list:
 * ~Hunt mode~
 * ~Multiple profiles~
     * ~Button to load other profiles~
