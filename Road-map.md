@@ -1,14 +1,14 @@
-# 2.0
+# 2.0 - "Finished"
+# 1.9 - Item Images
 * Unique image for every item
+# 1.8 - Skill Trees
 * Skill tree builder for every character from every game
-# 1.9
-# 1.8
 # 1.7
 # 1.6
 # 1.5
-# 1.4
+# 1.4 - UI control
 * Item counter rework
-# 1.3
+# 1.3 - Multiplatform
 * ~Stable installer for Windows~
 * Stable installer for Linux
   * Flatpak most likely, maybe Appimage as well
