@@ -34,3 +34,5 @@
 * ~Make wiki and lootlemon links optional in item data~
 * **More and better options for the item counter**
   * **Rework the code to be more like the filter system**
+* ~Add performance stats
+  * Toggleable in the settings
