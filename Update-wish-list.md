@@ -20,7 +20,7 @@
 * ~Get a native linux version working~
   * **Need to get a way to easily install**
   * **Perhaps multiple options?**
-    * **Appimage**
+    * ~Appimage~
     * **Flatpak**
 * ~Add current profile to the top banner~
     * ~Maybe move the one from the settings menu (created a new combobox)~
@@ -33,6 +33,6 @@
    * **Will need to work out a decent workflow for this for it to be feasible to collect 1.3k+ images**
 * ~Make wiki and lootlemon links optional in item data~
 * **More and better options for the item counter**
-  * **Rework the code to be more like the filter system**
-* **Add performance stats**
-  * **Toggleable in the settings**
+  * ~Rework the code to be more like the filter system~
+* ~Add performance stats~
+  * ~Toggleable in the settings~
