@@ -1,2 +1,4 @@
-* Fix metadata on flatpak
-* icon and app name don't show properly on fedora for rpm
+* Icon and name don't show properly for AppImage on Fedora
+* Custom app icon
+* Update notes on what need updated each time there's a new release
+* Test new packages on various different installs
